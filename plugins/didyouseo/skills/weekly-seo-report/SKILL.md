@@ -11,7 +11,7 @@ Produce a one-screen report a founder or client can read in two minutes.
 
 - `list_sites` - find the site and its id.
 - `get_site_score` - latest technical score and top issues.
-- `get_search_console_changes` (website, days=7) - clicks and position changes against the previous 7 days.
+- `get_search_console_changes` (website, days=7) - site totals, pages and queries that moved, against the previous 7 days. Use its `totals` for the headline numbers; don't add up pages.
 - `get_search_console_keywords` (website, days=28) - top queries for context.
 - `get_ga4_organic_traffic` (website, days=7) - organic sessions, conversions and AI-assistant visits, if Google Analytics is connected.
 

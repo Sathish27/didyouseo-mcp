@@ -9,7 +9,7 @@ Work out whether a drop is technical, a ranking loss, a demand change or a resul
 
 ## Tools
 
-- `get_search_console_changes` (website, days) - biggest click losers and gainers against the previous period, with position changes.
+- `get_search_console_changes` (website, days) - site totals for both periods (with their dates), plus the pages and queries that lost or gained the most clicks, with position changes.
 - `run_seo_audit` (url) - audit the pages that lost the most.
 - `check_robots_txt` (url) - rule out a crawl block.
 - `get_ga4_organic_traffic` (website, days) - confirm the drop in real visits, if Google Analytics is connected.
@@ -18,7 +18,7 @@ Work out whether a drop is technical, a ranking loss, a demand change or a resul
 
 1. Ask when the drop started if the user didn't say. Use a window that covers it: `days: 28` for a recent drop, `days: 90` for a slow decline.
 2. Call `get_search_console_changes`. If Google Analytics is connected, also call `get_ga4_organic_traffic` for the same window: if Search Console clicks held but GA4 organic sessions fell, suspect tracking (a removed or broken GA4 tag), not SEO.
-3. Classify the pattern from the losers:
+3. Start from `totals` (current vs previous) to size the drop, then classify the pattern from `page_losers` and `losers`:
    - **Position fell, impressions held** - ranking loss. Likely content or competition.
    - **Impressions fell, position held** - demand or seasonality. Fewer people searching.
    - **Impressions held, position held, clicks fell** - the result page changed (AI Overview, new features). CTR problem, not a ranking problem.

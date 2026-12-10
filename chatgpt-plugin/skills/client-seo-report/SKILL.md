@@ -10,7 +10,7 @@ Write the report an agency sends a client every month. Clients read the first pa
 ## Tools
 
 - `list_sites`, `get_site_score` - technical health and open issues.
-- `get_search_console_changes` (website, days=28) - month-over-month movement.
+- `get_search_console_changes` (website, days=28) - month-over-month movement: site totals, top pages and queries that moved.
 - `get_search_console_keywords` (website, days=28) - top queries.
 - `get_ga4_organic_traffic` (website, days=28) - visits, conversions and AI-assistant visits, if Google Analytics is connected.
 
